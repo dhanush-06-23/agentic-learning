@@ -10,3 +10,12 @@ langchain_tavily
 langchain-mcp-adapters
 mcp
 fastmcp
+
+# RAG
+langchain-core
+pypdf
+pymupdf
+sentence-transformers
+faiss-cpu
+chromadb
+typesense

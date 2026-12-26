@@ -1,2 +1,4 @@
 .venv/
 .env
+# Local vector DB files (rebuilt by the notebooks)
+data/vector_store/
